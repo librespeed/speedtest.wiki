@@ -1,0 +1,18 @@
+## Requirements
+* A server with a fast connection (at least 100 Mbps recommended)
+* Apache 2 or IIS (also reported working with nginx but untested), configured to accept large POST requests (up to 20 megabytes). Default settings are fine.
+
+## Quick installation videos
+* [Debian 9.0 with Apache](https://fdossena.com/?p=speedtest/quickstart_deb.frag)
+* [Windows Server 2016 with IIS](https://fdossena.com/?p=speedtest/quickstart_win.frag)
+
+## Installation
+To install the test on your server, upload the following files:
+
+* `speedtest_worker.min.js`
+* `garbage.php`
+* `getIP.php`
+* `empty.php`
+* one of the examples
+
+__Important:__ keep all the files together; all paths are relative to the js file
