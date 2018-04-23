@@ -10,16 +10,22 @@ This is an XHR-based HTML5 Speedtest. It can measure download speed, upload spee
     * [With docker](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP-Docker))
   * [With Node.js](https://github.com/adolfintel/speedtest/wiki/Installation-(Node.js))
   * [Without a backend](https://github.com/adolfintel/speedtest/wiki/Installation-(No-backend))
+* [Troubleshooting, common problems, known limitations](https://github.com/adolfintel/speedtest/wiki/Troubleshooting,-common-problems,-known-limitations)
 
 ## Advanced topics
 * [Customizing the front-end](https://github.com/adolfintel/speedtest/wiki/Customizing-the-front-end)
   * [Changing the test settings](https://github.com/adolfintel/speedtest/wiki/Changing-the-test-settings)
 * [Setting up the telemetry (PHP only)](https://github.com/adolfintel/speedtest/wiki/Telemetry-(PHP-only))
 
+## Developers
+* [Federico Dossena](https://fdossena.com): original author of this project, maintaining the ```master``` branch
+* [dunklesToast](https://github.com/dunklesToast): maintainer of the Node.js port in the ```node``` branch
 
-* nodeJS Version
-  * [Install](https://github.com/adolfintel/speedtest/wiki/Install-the-nodeJS-Version)
+## License
+This software is under the [GNU LGPL license, Version 3 or newer](http://www.gnu.org/licenses/lgpl.html).
 
+To put it short: you are free to use, study, modify, and redistribute this software and modified versions of it, for free or for money.
+You can also use it in proprietary software but all changes to this software must remain under the same GNU LGPL license.
 
-
+Contact me at [dosse91@paranoici.org](mailto:dosse91@paranoici.org) for other licensing models.
 
