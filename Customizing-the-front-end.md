@@ -138,6 +138,11 @@ var params{
 }
 w.postMessage('start '+JSON.stringify(params))
 ```
+
+### Changing the test settings
+Here's a [list of test settings](https://github.com/adolfintel/speedtest/wiki/Changing-the-test-settings) that can be changed when the test is started
+
+
 ### Aborting the test prematurely
 The test can be aborted at any time by sending an abort command to the worker:
 
@@ -148,3 +153,4 @@ w.postMessage('abort')
 This will terminate all network activity and stop the worker.
 
 __Important:__ do not simply kill the worker while it's running, as it may leave pending XHR requests!
+
