@@ -1,5 +1,3 @@
-Welcome to the Speedtest wiki!
-
 ## Introduction
 This is an XHR-based HTML5 Speedtest. It can measure download speed, upload speed, ping and jitter of your connection.
 
@@ -16,6 +14,7 @@ This is an XHR-based HTML5 Speedtest. It can measure download speed, upload spee
 * [Customizing the front-end](https://github.com/adolfintel/speedtest/wiki/Customizing-the-front-end)
   * [Changing the test settings](https://github.com/adolfintel/speedtest/wiki/Changing-the-test-settings)
 * [Setting up the telemetry (PHP only)](https://github.com/adolfintel/speedtest/wiki/Telemetry-(PHP-only))
+* [Contributing](https://github.com/adolfintel/speedtest/wiki/Contributing)
 
 ## Developers
 * [Federico Dossena](https://fdossena.com): original author of this project, maintaining the ```master``` branch
