@@ -1,4 +1,4 @@
-The default settings should be fine for everyone, but if you want to change them, it is possible to do so in the front-end (your HTML file). 
+The default settings should be fine for everyone, but if you want to change them, it is possible to do so in the front-end (your HTML file). See [Customizing the front-end](https://github.com/adolfintel/speedtest/wiki/Customizing-the-front-end).  
 You can change these settings and pass them to the worker as JSON when you start it, like this:
 ```js
 var params{
