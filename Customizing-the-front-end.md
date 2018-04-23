@@ -138,3 +138,13 @@ var params{
 }
 w.postMessage('start '+JSON.stringify(params))
 ```
+### Aborting the test prematurely
+The test can be aborted at any time by sending an abort command to the worker:
+
+```js
+w.postMessage('abort')
+```
+
+This will terminate all network activity and stop the worker.
+
+__Important:__ do not simply kill the worker while it's running, as it may leave pending XHR requests!
