@@ -7,7 +7,9 @@
 * [Windows Server 2016 with IIS](https://fdossena.com/?p=speedtest/quickstart_win.frag)
 
 ## Installation
-To install the test on your server, upload the following files:
+First, download the speedtest. You can either download the zip file and extract it, or clone this git repository: ```https://github.com/adolfintel/speedtest.git```
+
+To install the test on your server, upload the following files to it:
 
 * `speedtest_worker.min.js`
 * `garbage.php`
