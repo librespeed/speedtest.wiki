@@ -3,7 +3,7 @@ This is an XHR-based HTML5 Speedtest. It can measure download speed, upload spee
 
 ## Main topics
 * [Client-side requirements](https://github.com/adolfintel/speedtest/wiki/Client-side-requirements)
-* Installation
+* [Installation](https://github.com/adolfintel/speedtest/wiki/Installation)
   * [With PHP](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP))
     * [With docker](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP-Docker))
   * [With Node.js](https://github.com/adolfintel/speedtest/wiki/Installation-(Node.js))
