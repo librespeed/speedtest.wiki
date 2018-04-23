@@ -19,7 +19,7 @@
 
 #### Windows
 1. Install git via [Git For Windows](https://gitforwindows.org/)
-2. Open the command prompt
+2. Open git bash
 2. Clone the repo and enter the directory: `git clone https://github.com/adolfintel/speedtest.git && cd speedtest && git checkout node`
 3. Install the node dependencies by executing `npm i` or `yarn` (depending on which Package Manager you use)
 4. Start the Speedtest Server: `node Speedtest.js`
