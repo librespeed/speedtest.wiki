@@ -1,8 +1,8 @@
 ## Telemetry
-Telemetry currently requires PHP and either MySQL, PostgreSQL or SQLite.
+Telemetry currently requires PHP and either MySQL, PostgreSQL or SQLite. Alternatively, it is possible to save to a CSV file.
 To set up the telemetry, we need to do 4 things:
 * copy `telemetry.php` and `telemetry_settings.php`
-* edit `telemetry_settings.php` to add your database settings
+* edit `telemetry_settings.php` to add your database or CSV settings
 * create the database
 * enable telemetry
 
@@ -34,6 +34,13 @@ $PostgreSql_password="PASSWORD"; //your database password
 $PostgreSql_hostname="DB_HOSTNAME"; //database address, usually localhost
 $PostgreSql_databasename="DB_NAME"; //the name of the database where you loaded telemetry_postgresql.sql
 ```
+
+If you choose to use a CSV file, you must set the Csv_File and timezone variables.
+```php
+$Csv_File="myReportFile.csv";
+$timezone='Europe/Paris';
+```
+__Note__: CSV currently only supports basic telemetry, the log will not be saved
 
 ### Enabling telemetry
 Edit your test page; where you start the worker, you need to specify the `telemetry_level`.  
