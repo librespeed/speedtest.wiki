@@ -26,5 +26,5 @@ This software is under the [GNU LGPL license, Version 3 or newer](http://www.gnu
 To put it short: you are free to use, study, modify, and redistribute this software and modified versions of it, for free or for money.
 You can also use it in proprietary software but all changes to this software must remain under the same GNU LGPL license.
 
-Contact me at [dosse91@paranoici.org](mailto:dosse91@paranoici.org) for other licensing models.
+Contact me at [info@fdossena.com](mailto:info@fdossena.com) for other licensing models.
 
