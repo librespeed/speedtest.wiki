@@ -4,6 +4,8 @@
 * nodeJS (tested with 8.10)
 * npm or yarn
 
+__Note__: [prebuilt packages](https://github.com/adolfintel/speedtest/wiki/Using-prebuilt-NodeJS-Binaries) are available for Windows, macOS and Linux. No installation is required for these.
+
 #### Linux:
 1. Install git by executing `sudo apt install git`
 2. Clone the repo and enter the directory: `git clone https://github.com/adolfintel/speedtest.git && cd speedtest && git checkout node`
