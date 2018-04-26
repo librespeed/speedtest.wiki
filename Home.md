@@ -14,6 +14,7 @@ This is an XHR-based HTML5 Speedtest. It can measure download speed, upload spee
 * [Customizing the front-end](https://github.com/adolfintel/speedtest/wiki/Customizing-the-front-end)
   * [Changing the test settings](https://github.com/adolfintel/speedtest/wiki/Changing-the-test-settings)
 * [Setting up the telemetry (PHP only)](https://github.com/adolfintel/speedtest/wiki/Telemetry-(PHP-only))
+* [Using PM2 (nodeJS only)](https://github.com/adolfintel/speedtest/wiki/Using-PM2-to-keep-the-Node-Server-running)
 * [Contributing](https://github.com/adolfintel/speedtest/wiki/Contributing)
 
 ## Developers
