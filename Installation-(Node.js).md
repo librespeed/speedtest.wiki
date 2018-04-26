@@ -24,3 +24,5 @@
 3. Install the node dependencies by executing `npm i` or `yarn` (depending on which Package Manager you use)
 4. Start the Speedtest Server: `node Speedtest.js`
 
+## Next steps:
+* [Using PM2 to keep the instance running](https://github.com/adolfintel/speedtest/wiki/Using-PM2-to-keep-the-Node-Server-running)
