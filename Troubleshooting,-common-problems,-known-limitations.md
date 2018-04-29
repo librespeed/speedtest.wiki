@@ -1,6 +1,6 @@
 
 ## Troubleshooting
-These are the most common issues reported by users, and how to fix them. If you still need help, contact me at [dosse91@paranoici.org](mailto:dosse91@paranoici.org).
+These are the most common issues reported by users, and how to fix them. If you still need help, contact me at [info@fdossena.com](mailto:info@fdossena.com).
 
 #### Download test gives very low result
 Are garbage.php and empty.php (or your replacements) reachable?  
