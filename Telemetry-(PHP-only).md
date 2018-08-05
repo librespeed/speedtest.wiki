@@ -46,7 +46,7 @@ __Note__: CSV currently only supports basic telemetry, the log will not be saved
 Edit your test page; where you start the worker, you need to specify the `telemetry_level`.  
 There are 3 levels:
 * `none`: telemetry is disabled (default)
-* `basic`: telemetry collects IP, User Agent, Preferred language, Test results
+* `basic`: telemetry collects IP, ISP info, User Agent, Preferred language, Test results
 * `full`: same as above, but also collects a log (10-150 Kb each, not recommended)
 
 Example:
