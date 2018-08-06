@@ -22,6 +22,8 @@ This is an XHR-based HTML5 Speedtest. It can measure download speed, upload spee
 * [Federico Dossena](https://fdossena.com): original author of this project, maintaining the ```master``` branch
 * [dunklesToast](https://github.com/dunklesToast): maintainer of the Node.js port in the ```node``` branch
 
+If you don't understand something in the documentation or this wiki, contact me at [info@fdossena.com](mailto:info@fdossena.com).
+
 ## License
 This software is under the [GNU LGPL license, Version 3 or newer](http://www.gnu.org/licenses/lgpl.html).
 
