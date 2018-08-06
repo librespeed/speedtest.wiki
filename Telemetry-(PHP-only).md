@@ -1,18 +1,18 @@
 ## Telemetry
 Telemetry currently requires PHP and either MySQL, PostgreSQL or SQLite. Alternatively, it is possible to save to a CSV file.
 To set up the telemetry, we need to do 4 things:
-* copy `telemetry.php` and `telemetry_settings.php`
+* copy the `telemetry` folder
 * edit `telemetry_settings.php` to add your database or CSV settings
 * create the database
 * enable telemetry
 
 ### Creating the database
 This step is only for MySQL and PostgreSQL.  
-Log into your database using phpMyAdmin or a similar software and import the appropriate sql file into an empty database. For MySQL databases use `telemetry_mysql.sql` and for PostgreSQL databases use `telemetry_postgesql.sql`.
+Log into your database using phpMyAdmin or a similar software and import the appropriate sql file into an empty database. For MySQL databases use `telemetry_mysql.sql` and for PostgreSQL databases use `telemetry_postgesql.sql`. They're inside the `telemetry` folder. You can delete the files afterwards.  
 If you see a table called `speedtest_users`, empty, you did it right.
 
 ### Configuring `telemetry.php`
-Open telemetry_settings.php with notepad or a similar text editor.
+Open `telemetry_settings.php` with notepad or a similar text editor.
 Set your preferred database, ``$db_type="mysql";``, ``$db_type="sqlite";`` or ``$db_type="postgresql";``
 If you choose to use Sqlite3, you must set the path to your database file:
 ```php
@@ -23,7 +23,7 @@ If you choose to use MySQL, you must also add your database credentials:
 ```php
 $MySql_username="USERNAME"; //your database username
 $MySql_password="PASSWORD"; //your database password
-$MySql_hostname="DB_HOSTNAME"; //database address, usually localhost\
+$MySql_hostname="DB_HOSTNAME"; //database address, usually localhost
 $MySql_databasename="DB_NAME"; //the name of the database where you loaded telemetry_mysql.sql
 ```
 
@@ -56,5 +56,21 @@ w.postMessage('start {"telemetry_level":"basic"}')
 
 Also, see example-telemetry.html
 
+### Results sharing
+This feature generates an image that can be share by the user containing the download, upload, ping, jitter and ISP (if enabled).
+
+To use this feature, copy the `results` folder. You can customize the style of the generated image by editing the settings in `results/index.php`.
+
+This feature requires Telemetry to be enabled, and FreeType2 must be installed in PHP (if not already be installed by your distro).
+
+__Note:__ CSV doesn't currently support this.
+
+__Important:__ This feature relies on PHP functions `imagefttext` and `imageftbbox` that are well known for being problematic. The most common problem is that they can't find the font files and therefore nothing is drawn. This problem is metioned [here](http://php.net/manual/en/function.imagefttext.php) and was experienced by a lot of users.
+
 ### Seeing the results
-At the moment there is no front-end to see the telemetry data; you can connect to the database and see the collected results in the `speedtest_users` table.
+A basic front-end for visualizing and searching tests by ID is available in `telemetry/stats.php`.
+
+A login is required to access the interface. __Important__: change the default password in `telemetry_settings.php`.
+
+__Note:__ CSV doesn't currently support this.
+
