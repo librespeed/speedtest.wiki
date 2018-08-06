@@ -23,6 +23,10 @@ Make sure your server is sending the ```Connection:keep-alive``` header
 Edit getIP.php and replace lines 5-13 with what is more appropriate in your scenario.  
 Example: ```$ip = $_SERVER['HTTP_X_FORWARDED_FOR'];```
 
+#### The results sharing just generates a blank image
+If the image doesn't display and the browser displays a broken image icon, FreeType2 is not installed or configured properly.  
+If the image is blank, this usually happens because PHP can't find the font files inside the `results` folder. You can fix your PHP config or edit `results/index.php` and use absolute paths for the fonts. This is a [known issue with PHP](http://php.net/manual/en/function.imagefttext.php) and no real solution is known.
+
 ## Known bugs and limitations
 ### General
 * The ping/jitter test is measured by seeing how long it takes for an empty XHR to complete. It is not an acutal ICMP ping. Different browsers may also show different results, especially on very fast connections on slow devices.
