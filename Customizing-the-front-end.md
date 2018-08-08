@@ -64,18 +64,8 @@ we'll see the details of the format of the response.
 
 ```js
 w.onmessage = function (event) {
-  var data = event.data.split(';')
-  var testState = data[0]
-  var dlStatus = data[1]
-  var ulStatus = data[2]
-  var pingStatus = data[3]
-  var jitterStatus = data[5]
-  var clientIp = data[4]
-  var dlProgress = data[6]
-  var ulProgress = data[7]
-  var pingProgress = data[8]
-  var testId = data[9]
-  if (testState >= 4) {
+  var data = JSON.parse(event.data);
+  if (data.testState >= 4) {
     clearInterval(timer) // test is finished or aborted
   }
   // .. update your page here ..
@@ -83,12 +73,9 @@ w.onmessage = function (event) {
 ```
 
 #### Response format
-The response from the worker is composed of values separated by `;` (semicolon) in this
-format:
+The response from the worker is a JSON string containing these entries:
 
-`testState;dlStatus;ulStatus;pingStatus;clientIp;jitterStatus;dlProgress;ulProgress;pingProgress`
-
-* __testState__ is an integer between -1 and 5
+* __testState__: an integer between -1 and 5
     * `-1` = Test not started yet
     * `0` = Test starting
     * `1` = Download test in progress
@@ -96,22 +83,22 @@ format:
     * `3` = Upload test in progress
     * `4` = Test finished
     * `5` = Test aborted
-* __dlStatus__ is either
+* __dlStatus__: either
     * Empty string (not started or aborted)
     * Download speed in Megabit/s as a number with 2 decimals
     * The string "Fail" (test failed)
-* __ulStatus__ is either
+* __ulStatus__: either
     * Empty string (not started or aborted)
     * Upload speed in Megabit/s as a number with 2 decimals
     * The string "Fail" (test failed)
-* __pingStatus__ is either
+* __pingStatus__: either
     * Empty string (not started or aborted)
     * Estimated ping in milliseconds as a number with 2 decimals
     * The string "Fail" (test failed)
-* __clientIp__ is either
+* __clientIp__: either
     * Empty string (not fetched yet or failed)
-    * The client's IP address as a string
-* __jitterStatus__ is either
+    * The client's IP address as a string (with ISP info if enabled)
+* __jitterStatus__: either
     * Empty string (not started or aborted)
     * Estimated jitter in milliseconds as a number with 2 decimals (lower = stable connection)
     * The string "Fail" (test failed)
