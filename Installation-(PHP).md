@@ -1,7 +1,7 @@
 ## Requirements
 * A server with a fast connection (at least 100 Mbps recommended)
 * Apache 2 or IIS (also reported working with nginx but untested), configured to accept large POST requests (up to 20 megabytes). Default settings are fine.
-* PHP 5.3 or newer (works with PHP 7). OpenSSL and its PHP module must also be installed. This is usually done automatically when PHP is installed. 
+* PHP 5.4 or newer (works with PHP 7). OpenSSL and its PHP module must also be installed. This is usually done automatically when PHP is installed. 
 * If you want to use telemetry, some type of database is required. Options for this are be discussed in the [telemetry section](https://github.com/adolfintel/speedtest/wiki/Telemetry-(PHP-only)).
 * If you want to use the results sharing feature, FreeType2 and its PHP module must also be installed, if it's not already installed by your distro
 
