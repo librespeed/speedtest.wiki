@@ -1,8 +1,9 @@
 ## Telemetry
-Telemetry currently requires PHP and either MySQL, PostgreSQL or SQLite. Alternatively, it is possible to save to a CSV file.
+Telemetry currently requires PHP and either MySQL, PostgreSQL or SQLite.
+
 To set up the telemetry, we need to do 4 things:
 * copy the `telemetry` folder
-* edit `telemetry_settings.php` to add your database or CSV settings
+* edit `telemetry_settings.php` to add your database settings
 * create the database
 * enable telemetry
 
@@ -35,13 +36,6 @@ $PostgreSql_hostname="DB_HOSTNAME"; //database address, usually localhost
 $PostgreSql_databasename="DB_NAME"; //the name of the database where you loaded telemetry_postgresql.sql
 ```
 
-If you choose to use a CSV file, you must set the Csv_File and timezone variables.
-```php
-$Csv_File="myReportFile.csv";
-$timezone='Europe/Paris';
-```
-__Note__: CSV currently only supports basic telemetry, the log will not be saved
-
 ### Enabling telemetry
 Edit your test page; where you start the worker, you need to specify the `telemetry_level`.  
 There are 3 levels:
@@ -63,14 +57,10 @@ To use this feature, copy the `results` folder. You can customize the style of t
 
 This feature requires Telemetry to be enabled, and FreeType2 must be installed in PHP (if not already be installed by your distro).
 
-__Note:__ CSV doesn't currently support this.
-
 __Important:__ This feature relies on PHP functions `imagefttext` and `imageftbbox` that are well known for being problematic. The most common problem is that they can't find the font files and therefore nothing is drawn. This problem is metioned [here](http://php.net/manual/en/function.imagefttext.php) and was experienced by a lot of users.
 
 ### Seeing the results
 A basic front-end for visualizing and searching tests by ID is available in `telemetry/stats.php`.
 
 A login is required to access the interface. __Important__: change the default password in `telemetry_settings.php`.
-
-__Note:__ CSV doesn't currently support this.
 
