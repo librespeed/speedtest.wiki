@@ -9,7 +9,7 @@ To create the minified version, use [UglifyJS](https://github.com/mishoo/UglifyJ
 uglifyjs -c -o speedtest_worker.min.js -- speedtest_worker.js
 ```
 
-If you want your changes pulled into the project, pull requests are appreciated. If you don't use github (or git), simply contact me at [dosse91@paranoici.org](mailto:dosse91@paranoici.org) and send your changes.
+If you want your changes pulled into the project, pull requests are appreciated. If you don't use github (or git), simply contact me at [info@fdossena.com](mailto:info@fdossena.com) and send your changes.
 
 __Important:__ please add your name to modified versions to distinguish them from the main project.
 
