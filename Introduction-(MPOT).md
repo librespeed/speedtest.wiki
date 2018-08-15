@@ -5,7 +5,6 @@ The client side requirements for running the MPOT version are the same as the re
 A browser that supports XHR Level 2, Web Workers and CORS should be able to run the test. IE11 and newer browsers all support these features.
 
 ## Main topics
-* [Client-side requirements](https://github.com/adolfintel/speedtest/wiki/Client-side-requirements)
 * [Installation](https://github.com/adolfintel/speedtest/wiki/Installation-(MPOT))
 * [Telemetry and results sharing (PHP only)](https://github.com/adolfintel/speedtest/wiki/Setting-up-telemetry-and-results-sharing-(MPOT))
 
