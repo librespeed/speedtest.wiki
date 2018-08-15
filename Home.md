@@ -18,8 +18,13 @@ This is an XHR-based HTML5 Speedtest. It can measure download speed, upload spee
 * [Using PM2 (nodeJS only)](https://github.com/adolfintel/speedtest/wiki/Using-PM2-to-keep-the-Node-Server-running)
 * [Contributing](https://github.com/adolfintel/speedtest/wiki/Contributing)
 
+## Multiple test servers
+The `mpot` branch implements support for multiple points of test.
+[Documentation](https://github.com/adolfintel/speedtest/wiki/Introduction-(MPOT))
+
+
 ## Developers
-* [Federico Dossena](https://fdossena.com): original author of this project, maintaining the ```master``` branch
+* [Federico Dossena](https://fdossena.com): original author of this project, maintaining the ```master``` and ```mpot``` branches
 * [dunklesToast](https://github.com/dunklesToast): maintainer of the Node.js port in the ```node``` branch
 
 If you don't understand something in the documentation or this wiki, contact me at [info@fdossena.com](mailto:info@fdossena.com).
