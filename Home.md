@@ -19,7 +19,7 @@ This is an XHR-based HTML5 Speedtest. It can measure download speed, upload spee
 * [Contributing](https://github.com/adolfintel/speedtest/wiki/Contributing)
 
 ## Multiple test servers
-The `mpot` branch implements support for multiple points of test.
+The `mpot` branch implements support for multiple points of test.  
 [Documentation](https://github.com/adolfintel/speedtest/wiki/Introduction-(MPOT))
 
 
