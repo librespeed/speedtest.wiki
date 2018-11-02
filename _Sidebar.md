@@ -3,6 +3,7 @@
 * [Installation](https://github.com/adolfintel/speedtest/wiki/Installation)
   * [With PHP](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP))
     * [With docker](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP-with-Docker))
+    * [CentOS 7 with PHP7](https://github.com/adolfintel/speedtest/wiki/Installation-(CentOS-7-with-PHP7))
   * [With Node.js](https://github.com/adolfintel/speedtest/wiki/Installation-(Node.js))
     * [Using prebuilt binaries](https://github.com/adolfintel/speedtest/wiki/Using-prebuilt-NodeJS-Binaries)
   * [Without a backend](https://github.com/adolfintel/speedtest/wiki/Installation-(No-backend))
