@@ -1,6 +1,7 @@
 This speedtest supports several configurations.
 * [PHP](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP))
   * [With docker](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP-Docker))
+  * [CentOS 7 with PHP7](https://github.com/adolfintel/speedtest/wiki/Installation-(CentOS-7-with-PHP7))
 * [Node.js](https://github.com/adolfintel/speedtest/wiki/Installation-(Node.js))
 * [Without a backend](https://github.com/adolfintel/speedtest/wiki/Installation-(No-backend))
 
