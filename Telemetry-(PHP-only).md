@@ -43,7 +43,8 @@ Edit your test page; where you start the worker, you need to specify the `teleme
 There are 3 levels:
 * `none`: telemetry is disabled (default)
 * `basic`: telemetry collects IP, ISP info, User Agent, Preferred language, Test results
-* `full`: same as above, but also collects a log (10-150 Kb each, not recommended)
+* `full`: in addition to the basic telemetry, timing information is also collected so you know how long each part of the test took
+* `debug`: same as full, but also collects a debug log (10-150 Kb each, not recommended unless you're developing the speedtest)
 
 Example:
 ```js
