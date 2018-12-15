@@ -21,13 +21,13 @@ Look for the line that contains `postMessage('start `
 This is where custom parameters can be passed to the test as a JSON string. You can write the string manually or use ``JSON.stringify`` to do that for you.
 Here's an example:
 ```js
-w.postMessage('start {"time_dl":"10"}');
+w.postMessage('start {"time_dl_max":"20"}');
 ```
-This starts the test with default settings, but sets the download test to last only 10 seconds.  
+This starts the test with default settings, but sets the download test to last up to 20 seconds.  
 Here's a cleaner version using ``JSON.stringify``:
 ```js
 var params={
-	time_dl:10
+	time_dl_max:20
 }
 w.postMessage('start '+JSON.stringify(params))
 ```
