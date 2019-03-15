@@ -21,3 +21,5 @@ To install the test on your server, upload the following files to it:
 * one of the examples
 
 __Important:__ keep all the files together; all paths are relative to the js file
+
+__Important:__ Make sure PHP is allowed to write to the directory where you're instaling the speedtest because getIP.php needs to create a cache file to improve performance.
