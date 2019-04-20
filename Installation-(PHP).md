@@ -17,7 +17,6 @@ To install the test on your server, upload the following files to it:
 * `speedtest_worker.min.js`
 * `garbage.php`
 * `getIP.php`
-* `getIP_ipInfo_apikey.php`
 * `empty.php`
 * one of the examples
 
