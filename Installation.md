@@ -5,6 +5,9 @@ This speedtest supports several configurations.
 * [Node.js](https://github.com/adolfintel/speedtest/wiki/Installation-(Node.js))
 * [Without a backend](https://github.com/adolfintel/speedtest/wiki/Installation-(No-backend))
 
+### Ipinfo.io
+If you expect to serve more than ~500 tests per day, you will need to sign up to [ipinfo.io](https://ipinfo.io) and edit `getIP_ipInfo_apikey.php` to set your access token.
+
 ### Important notice on backwards compatibility
 __Do NOT link any file from github or fdossena.com directly into your HTML file.__
 
