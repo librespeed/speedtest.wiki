@@ -20,6 +20,8 @@ Each backend server for the speedtest needs the following files from the `Test b
 * garbage.php
 * getIP.php
 
+If you expect to serve more than ~500 tests per day, you will need to sign up to [ipinfo.io](https://ipinfo.io) and edit `getIP_ipInfo_apikey.php` to set your access token.
+
 Alternatively, if you're not using PHP, you'll need your replacements here.
 
 ### Configuring the frontend for your backend servers
