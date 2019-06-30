@@ -69,6 +69,6 @@ A login is required to access the interface. __Important__: change the default p
 Now that the test is installed, rename one of the examples to `index.html` and delete the other examples.  
 The best starting point for most people is `example-singleServer-pretty.html`. If you want to use telemetry and results sharing, use `example-singleServer-full.html` instead.
 
-If you don're not using telemetry and results sharing, you can delete the `results` folder too.
+If you're not using telemetry and results sharing, you can delete the `results` folder too.
 
 Details about the examples and how to make custom UIs will be discussed [here](https://github.com/adolfintel/speedtest/wiki/Making-a-custom-front-end).
