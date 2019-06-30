@@ -10,13 +10,6 @@ __Features:__
 * Results sharing (optional)
 * Multiple Points of Test (optional)
 
-## Quick start guides
-These guides cover a simple single server installation of the Speedtest.
-
-* [Quick start installation guide for Ubuntu Server 19.04](https://fdossena.com/?p=speedtest/quickstart_v5_ubuntu.frag)
-
-More guides will be added later
-
 ## Main topics
 * [Browser support](https://github.com/adolfintel/speedtest/wiki/Browser-support)
 * [Installation](https://github.com/adolfintel/speedtest/wiki/Installation)
