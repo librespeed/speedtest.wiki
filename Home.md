@@ -1,28 +1,43 @@
 ## Introduction
-This is an XHR-based HTML5 Speedtest. It can measure download speed, upload speed, ping and jitter of your connection.
+HTML5 Speedtest is a Free and Open Source speedtest that you can host on your server(s), and users can run in their browser.
+
+__Features:__
+* Download test
+* Upload test
+* Ping and Jitter test
+* IP address, ISP and distance detection
+* Telemetry (optional)
+* Results sharing (optional)
+* Multiple Points of Test (optional)
+
+## Quick start guides
+These guides cover a simple single server installation of the Speedtest.
+
+* [Quick start installation guide for Ubuntu Server 19.04](https://fdossena.com/?p=speedtest/quickstart_v5_ubuntu.frag)
+
+More guides will be added later
 
 ## Main topics
-* [Client-side requirements](https://github.com/adolfintel/speedtest/wiki/Client-side-requirements)
+* [Browser support](https://github.com/adolfintel/speedtest/wiki/Browser-support)
 * [Installation](https://github.com/adolfintel/speedtest/wiki/Installation)
   * [With PHP](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP))
     * [With docker](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP-with-Docker))
-    * [CentOS 7 with PHP7](https://github.com/adolfintel/speedtest/wiki/Installation-(CentOS-7-with-PHP7))
+  * [Multiple test points, PHP](https://github.com/adolfintel/speedtest/wiki/Multiple-test-points-(PHP))
   * [With Node.js](https://github.com/adolfintel/speedtest/wiki/Installation-(Node.js))
     * [Using prebuilt binaries](https://github.com/adolfintel/speedtest/wiki/Using-prebuilt-NodeJS-Binaries)
-  * [Without a backend](https://github.com/adolfintel/speedtest/wiki/Installation-(No-backend))
 * [Troubleshooting, common problems, known limitations](https://github.com/adolfintel/speedtest/wiki/Troubleshooting,-common-problems,-known-limitations)
 
 ## Advanced topics
-* [Customizing the front-end](https://github.com/adolfintel/speedtest/wiki/Customizing-the-front-end)
-  * [Changing the test settings](https://github.com/adolfintel/speedtest/wiki/Changing-the-test-settings)
-* [Setting up the telemetry and results sharing (PHP only)](https://github.com/adolfintel/speedtest/wiki/Telemetry-(PHP-only))
+* [Making a custom front-end](https://github.com/adolfintel/speedtest/wiki/Making-a-custom-front-end)
 * [Using PM2 (nodeJS only)](https://github.com/adolfintel/speedtest/wiki/Using-PM2-to-keep-the-Node-Server-running)
+* [Alternative backends](https://github.com/adolfintel/speedtest/wiki/Alternative-backends)
+  * [No backend](https://github.com/adolfintel/speedtest/wiki/No-backend)
+* [Implementation details](https://github.com/adolfintel/speedtest/wiki/Implementation-details)
+  * [speedtest.js](https://github.com/adolfintel/speedtest/wiki/speedtest.js)
+  * [speedtest_worker.js](https://github.com/adolfintel/speedtest/wiki/speedtest_worker.js)
+  * [backend files](https://github.com/adolfintel/speedtest/wiki/backend-files)
+  * [results files](https://github.com/adolfintel/speedtest/wiki/results-files)
 * [Contributing](https://github.com/adolfintel/speedtest/wiki/Contributing)
-
-## Multiple test servers
-The `mpot` branch implements support for multiple points of test.  
-[Documentation](https://github.com/adolfintel/speedtest/wiki/Introduction-(MPOT))
-
 
 ## Developers
 * [Federico Dossena](https://fdossena.com): original author of this project, maintaining the ```master``` and ```mpot``` branches
