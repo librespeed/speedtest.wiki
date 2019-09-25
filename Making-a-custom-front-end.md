@@ -115,7 +115,7 @@ __Main parameters:__
     * Default: `telemetry/telemetry.php`
     * __Important:__ path is relative to js file
 	* __Note:__ you can ignore this parameter if you're not using the telemetry
-* __telemetry_level__: The type of telemetry to use. See the [telemetry section](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP)#configuring-telemetry) for more info about this
+* __telemetry_level__: The type of telemetry to use. See the [telemetry section](https://github.com/librespeed/speedtest/wiki/Installation-(PHP)#configuring-telemetry) for more info about this
 	* Default: `none`
 	* `basic`: send results only
 	* `full`: send results and timing information, even for aborted tests

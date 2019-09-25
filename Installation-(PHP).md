@@ -71,7 +71,7 @@ The best starting point for most people is `example-singleServer-pretty.html`. I
 
 If you're not using telemetry and results sharing, you can delete the `results` folder too.
 
-Details about the examples and how to make custom UIs will be discussed [here](https://github.com/adolfintel/speedtest/wiki/Making-a-custom-front-end).
+Details about the examples and how to make custom UIs will be discussed [here](https://github.com/librespeed/speedtest/wiki/Making-a-custom-front-end).
 
 #### Privacy
 Telemetry contains personal information (according to GDPR defintion), therefore it is important to treat this data respectfully of national and international laws, especially if you plan to offer the service in the European Union.

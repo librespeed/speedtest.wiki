@@ -2,11 +2,11 @@ This is where the actual speedtest code is. It receives the settings from the ma
 
 The worker accepts 3 commands:
 * `start`: starts the test. Optionally, test settings can be passed as a JSON string after the word start and a space
-* `status`: returns the current status as a JSON string. The status string contents are the ones described in the [Event handlers section in the section about making a custom front-end](https://github.com/adolfintel/speedtest/wiki/Making-a-custom-front-end#event-handlers).
+* `status`: returns the current status as a JSON string. The status string contents are the ones described in the [Event handlers section in the section about making a custom front-end](https://github.com/librespeed/speedtest/wiki/Making-a-custom-front-end#event-handlers).
 * `abort`: aborts the test
 
 #### Parameters
-In addition to the parameters listed in the [Test settings section in the section about making a custom front-end](https://github.com/adolfintel/speedtest/wiki/Making-a-custom-front-end#test-parameters), there is one additional setting:
+In addition to the parameters listed in the [Test settings section in the section about making a custom front-end](https://github.com/librespeed/speedtest/wiki/Making-a-custom-front-end#test-parameters), there is one additional setting:
 * `mpot`: set this to true to run the test with multiple points of test. This will add `cors=true` to all requests (all responses will contain CORS headers) and enable some extra quirks.
     Default: `false`
 

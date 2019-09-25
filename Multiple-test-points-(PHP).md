@@ -68,7 +68,7 @@ __Important__: For HTTPS, all your servers must have valid certificates or the b
 __Important__: Don't use my demo servers, they're slow!
 
 ##### Telemetry and results sharing
-Telemetry is stored on the frontend server. The setup procedure is the same as the [single server version](https://github.com/adolfintel/speedtest/wiki/Installation-(PHP)#configuring-telemetry).
+Telemetry is stored on the frontend server. The setup procedure is the same as the [single server version](https://github.com/librespeed/speedtest/wiki/Installation-(PHP)#configuring-telemetry).
 
 #### Test backends
 These are the servers that will actually be used to perform the test.
