@@ -33,7 +33,7 @@ __Features:__
 * [Contributing](https://github.com/librespeed/speedtest/wiki/Contributing)
 
 ## Developers
-* [Federico Dossena](https://fdossena.com): original author of this project, maintaining the ```master``` and ```mpot``` branches
+* [Federico Dossena](https://fdossena.com): original author of this project, maintaining the ```master``` branch
 * [dunklesToast](https://github.com/dunklesToast): maintainer of the Node.js port in the ```node``` branch
 
 If you don't understand something in the documentation or this wiki, contact me at [info@fdossena.com](mailto:info@fdossena.com).
