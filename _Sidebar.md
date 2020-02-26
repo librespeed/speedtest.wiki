@@ -6,6 +6,7 @@
   * [Multiple test points, PHP](https://github.com/librespeed/speedtest/wiki/Multiple-test-points-(PHP))
   * [With Node.js](https://github.com/librespeed/speedtest/wiki/Installation-(Node.js))
     * [Using prebuilt binaries](https://github.com/librespeed/speedtest/wiki/Using-prebuilt-NodeJS-Binaries)
+  * [With Go](https://github.com/librespeed/speedtest/wiki/Installation-(Go))
 * [Troubleshooting, common problems, known limitations](https://github.com/librespeed/speedtest/wiki/Troubleshooting,-common-problems,-known-limitations)
 
 ## Advanced topics
