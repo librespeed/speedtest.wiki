@@ -85,7 +85,9 @@ The web server should listen on port `8989` by default. If you have changed `bin
 
 ### Test
 
-You can now access the backend via `http://127.0.0.1:8989/example-singleServer-full.html` (or the address and port you have defined in `settings.toml`. If you plan to use another frontend example, make sure to add the server to the `Speedtest` object in JavaScript (inlined within the HTML examples), and put the resulting HTML into the `assets` directory.
+You can now access the backend via `http://127.0.0.1:8989/example-singleServer-full.html` (or the address and port you have defined in `settings.toml`. 
+
+If you plan to use another frontend example, make sure to add the server to the `Speedtest` object in JavaScript (inlined within the HTML examples), and put the resulting HTML into the `assets` directory.
 
 If you want to access a default page via `http://127.0.0.1:8989/` directly (without the long filename), simply rename the default page to `index.html` and put it into the `assets` directory.
 
