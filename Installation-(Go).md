@@ -23,7 +23,7 @@ The following example will use 64-bit Linux as the operating system. Use the cor
 OS and system architecture.
 
 ```
-$ go build -o speedtest-backend main.go
+$ GOOS=linux GOARCH=amd64 go build -o speedtest-backend main.go
 ```
 
 ### Deploy
