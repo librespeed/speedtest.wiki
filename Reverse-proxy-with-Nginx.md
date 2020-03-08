@@ -1,6 +1,6 @@
 To expose the locally running service to the internet you need to configure a reverse proxy. Depending on how you run the service (Docker, Go binary) you need to change the port in the config below.
 
-You also need to obtain a SSL certificate from for example Let's Encrypt.
+You also need to obtain a SSL certificate from for example Let's Encrypt with [certbot](https://certbot.eff.org/instructions).
 
 ```
 # IPv4
