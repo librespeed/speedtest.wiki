@@ -39,6 +39,8 @@ You also need to obtain a SSL certificate from for example Let's Encrypt with [c
 # IPv4 encrypted HTTPS
 <VirtualHost Your.Public.IPv4.Address:443>
   ServerName librespeed.example.org
+  Protocols h2 h2c http/1.1
+
   ProxyRequests Off
   ProxyPreserveHost On
 
@@ -46,8 +48,8 @@ You also need to obtain a SSL certificate from for example Let's Encrypt with [c
   CustomLog /dev/null combined
 
   SSLEngine On
-  SSLCertificateFile      /path/to/fullchain.pem
-  SSLCertificateKeyFile   /path/to/privkey.pem
+  SSLCertificateFile /path/to/fullchain.pem
+  SSLCertificateKeyFile /path/to/privkey.pem
   SSLCertificateChainFile /path/to/chain.pem
 
   <Location />
@@ -59,6 +61,8 @@ You also need to obtain a SSL certificate from for example Let's Encrypt with [c
 # IPv6 encrypted HTTPS
 <VirtualHost [Your:Public:IPv6::Address]:443>
   ServerName librespeed.example.org
+  Protocols h2 h2c http/1.1
+
   ProxyRequests Off
   ProxyPreserveHost On
 
@@ -66,8 +70,8 @@ You also need to obtain a SSL certificate from for example Let's Encrypt with [c
   CustomLog /dev/null combined
 
   SSLEngine On
-  SSLCertificateFile      /path/to/fullchain.pem
-  SSLCertificateKeyFile   /path/to/privkey.pem
+  SSLCertificateFile /path/to/fullchain.pem
+  SSLCertificateKeyFile /path/to/privkey.pem
   SSLCertificateChainFile /path/to/chain.pem
 
   <Location />
