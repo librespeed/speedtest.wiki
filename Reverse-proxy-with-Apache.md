@@ -3,6 +3,9 @@ Depending on how you run the service (Docker, Go binary) you need to change the 
 
 You also need to obtain a SSL certificate from for example Let's Encrypt with [certbot](https://certbot.eff.org/instructions).
 
+IPv4 and IPv6 is intentionally separate, otherwise it is not possible to forward the IPv6 address from the client to the backend.  
+If you do not have IPv6 please remove the IPv6 blocks from the virtual host below.
+
 ```
 # IPv4 plain HTTP
 <VirtualHost Your.Public.IPv4.Address:80>
