@@ -21,6 +21,7 @@ server {
     proxy_set_header X-Real-IP $remote_addr;
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
   }
+  client_max_body_size 21M;
 }
 
 # IPv6 plain HTTP
@@ -38,6 +39,7 @@ server {
     proxy_set_header X-Real-IP $remote_addr;
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
   }
+  client_max_body_size 21M;
 }
 
 
@@ -61,6 +63,7 @@ server {
     proxy_set_header X-Real-IP $remote_addr;
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
   }
+  client_max_body_size 21M;
 }
 
 # IPv6 encrypted HTTPS
@@ -82,5 +85,6 @@ server {
     proxy_set_header X-Real-IP $remote_addr;
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
   }
+  client_max_body_size 21M;
 }
 ```
