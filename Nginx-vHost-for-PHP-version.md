@@ -8,6 +8,7 @@ server {
   server_name librespeed.example.org;
 
   root /var/www/speedtest;
+  client_max_body_size 21M;
 
   location ~ \.php$ {
     include snippets/fastcgi-php.conf;
@@ -29,6 +30,7 @@ server {
   ssl_trusted_certificate /path/to/chain.pem;
 
   root /var/www/speedtest;
+  client_max_body_size 21M;
 
   location ~ \.php$ {
     include /etc/nginx/misc/fastcgi-php.conf;
