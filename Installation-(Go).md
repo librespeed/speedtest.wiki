@@ -7,6 +7,15 @@
 
 ## Build from source
 
+### Install newer version of Go (if necessary)
+
+```
+$ go get golang.org/dl/go1.14.2
+# Assuming your GOPATH is default (~/go), Go 1.14.2 will be installed in ~/go/bin
+$ ~/go/bin/go1.14.2 version
+go version go1.14.2 linux/amd64
+```
+
 ### Clone the repository
 
 ```
@@ -14,7 +23,7 @@
 $ git clone https://github.com/librespeed/speedtest
 $ cd speedtest
 # Switch to `go` branch
-$ git checkout -b go
+$ git checkout go
 ```
 
 ### Build
@@ -45,12 +54,11 @@ Configure your LibreSpeed backend by editing the `settings.toml` file. Comments 
 bind_address="127.0.0.1"
 # backend listen port
 listen_port=8989
-# download test chunks
-download_chunks=4
+# Server location, use zeroes to fetch from API automatically
+server_lat=0
+server_lng=0
 # ipinfo.io API key, if applicable
 ipinfo_api_key=""
-# distance unit used in frontend, available options: M (miles), K (kilometers), N (nautical miles)
-distance_unit="K"
 
 # password for logging into statistics page
 statistics_password="PASSWORD"
@@ -81,7 +89,7 @@ $ cd ~/speedtest
 $ ./speedtest-backend
 ```
 
-The web server should listen on port `8989` by default. If you have changed `bind_address` or `listen_port` in the config, access the backend by the configured `address:port`.
+The web server should listen on port `8989` on localhost (127.0.0.1) by default. If you have changed `bind_address` or `listen_port` in the config, access the backend by the configured `address:port`.
 
 ### Test
 
@@ -94,3 +102,24 @@ If you want to access a default page via `http://127.0.0.1:8989/` directly (with
 ### Reverse proxy (Nginx, etc.)
 
 If you plan to use a reverse proxy in front of the LibreSpeed backend, make sure you pass the real client IP to the backend (usually by `X-Real-IP`, `X-Forwarded-For` and friends), or else the client's IP on the speed test page would always be the address of your Nginx host.
+
+#### Reverse proxy configuration example (Nginx)
+
+```
+server {
+	listen 80;
+	listen [::]:80;
+	server_name speedtest.example.com;
+
+        # You can map the speedtest under another directory like this
+	location /speedtest/ {
+		proxy_set_header Host $http_host;
+		proxy_set_header X-Real-IP $remote_addr;
+		proxy_set_header X-Forwarded-Host $http_host;
+		proxy_set_header X-Forwarded-Server $http_host;
+		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+		proxy_set_header X-Forwarded-Proto $scheme;
+		proxy_pass http://127.0.0.1:8989/;
+	}
+}
+```
