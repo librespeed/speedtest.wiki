@@ -44,6 +44,13 @@ $ GOOS=windows GOARCH=amd64 go build -ldflags "-w -s" -trimpath -o speedtest-bac
 
 For an exhaustive list of `GOOS`, `GOARCH`, `GOARM`, `GOMIPS`, check out the [official Go documentation](https://golang.org/doc/install/source#environment).
 
+Some additional info for cross compiling environment variables:
+
+Supported platforms: https://github.com/golang/go/wiki/MinimumRequirements
+Possible `GOOS` and `GOARCH` combinations: https://gist.github.com/asukakenji/f15ba7e588ac42795f421b48b8aede63 (Credit: @asukakenji)
+`GOARM`: https://github.com/golang/go/wiki/GoArm
+`GOMIPS`: https://github.com/golang/go/wiki/GoMips
+
 ### Deploy
 
 Copy the compiled binary `speedtest-backend` (or `speedtest-backend.exe` for Windows), `settings.toml` and the `assets` directory to the destination server/directory.
