@@ -42,6 +42,13 @@ $ GOOS=linux GOARCH=mipsle GOMIPS=softfloat go build -ldflags "-w -s" -trimpath 
 $ GOOS=windows GOARCH=amd64 go build -ldflags "-w -s" -trimpath -o speedtest-backend.exe main.go
 ```
 
+If the resulting binary is too big for you, consider compressing it with `upx` (you need to install it with your package manager):
+
+```
+# Using compression level 9 is enough for most cases
+$ upx -9 speedtest-backend
+```
+
 For an exhaustive list of `GOOS`, `GOARCH`, `GOARM`, `GOMIPS`, check out the [official Go documentation](https://golang.org/doc/install/source#environment).
 
 Some additional info for cross compiling environment variables:
