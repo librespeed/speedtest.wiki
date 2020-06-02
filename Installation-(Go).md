@@ -46,9 +46,9 @@ For an exhaustive list of `GOOS`, `GOARCH`, `GOARM`, `GOMIPS`, check out the [of
 
 Some additional info for cross compiling environment variables:
 
-Supported platforms: https://github.com/golang/go/wiki/MinimumRequirements
-Possible `GOOS` and `GOARCH` combinations: https://gist.github.com/asukakenji/f15ba7e588ac42795f421b48b8aede63 (Credit: @asukakenji)
-`GOARM`: https://github.com/golang/go/wiki/GoArm
+Supported platforms: https://github.com/golang/go/wiki/MinimumRequirements  
+Possible `GOOS` and `GOARCH` combinations: https://gist.github.com/asukakenji/f15ba7e588ac42795f421b48b8aede63 (Credit: @asukakenji)  
+`GOARM`: https://github.com/golang/go/wiki/GoArm  
 `GOMIPS`: https://github.com/golang/go/wiki/GoMips
 
 ### Deploy
