@@ -32,8 +32,17 @@ The following example will use 64-bit Linux as the operating system. Use the cor
 OS and system architecture.
 
 ```
-$ GOOS=linux GOARCH=amd64 go build -o speedtest-backend main.go
+# For Linux running on x86-64
+$ GOOS=linux GOARCH=amd64 go build -ldflags "-w -s" -trimpath -o speedtest-backend main.go
+# For Linux running on ARMv7
+$ GOOS=linux GOARCH=arm GOARM=7 go build -ldflags "-w -s" -trimpath -o speedtest-backend main.go
+# For Linux running on MIPSEL without hard floating point
+$ GOOS=linux GOARCH=mipsle GOMIPS=softfloat go build -ldflags "-w -s" -trimpath -o speedtest-backend main.go
+# For Windows running on x86-64
+$ GOOS=windows GOARCH=amd64 go build -ldflags "-w -s" -trimpath -o speedtest-backend.exe main.go
 ```
+
+For an exhaustive list of `GOOS`, `GOARCH`, `GOARM`, `GOMIPS`, check out the [official Go documentation](https://golang.org/doc/install/source#environment).
 
 ### Deploy
 
