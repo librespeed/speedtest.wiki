@@ -1,5 +1,3 @@
-In case it can help any other CentOS 8 (Red Hat 8) users out there using LibreSpeed I've summarized the steps needed to get LibreSpeed running on a basic CentOS 8 install.  I basically converted the Ubuntu "Speedtest Quick Installation Guide" video https://fdossena.com/?p=speedtest/quickstart_v5_ubuntu.frag into a CentOS 8 (text) version.
-
 Note all commands are ran as root unless otherwise noted.
 
 ### Part 1 - basic installation
